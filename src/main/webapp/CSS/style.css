@@ -1,0 +1,2190 @@
+@font-face {
+  font-family: "SFProDisplay-Light";
+  src: url('../assets/fonts/SF-Pro-Display-Light.otf') format("opentype");
+}
+
+html{
+	font-family:SFProDisplay-Light;
+	 -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+   margin: 0px;
+  overflow-x:hidden;
+  scroll-behavior: smooth;
+}
+
+body{
+	padding:0px;
+	margin:0px;
+	/* font-family: OpenSans-Regular, sans-serif; */
+}
+
+th div{
+	width:95%;
+}
+
+th div input{
+	width:90%;
+}
+
+th{
+	padding:5px 0px;
+}
+
+thead th:first-child{
+	padding-left:3px;
+}
+
+/* width */
+.sales_table tbody::-webkit-scrollbar,
+.purchase_table tbody::-webkit-scrollbar,
+.searchTable tbody::-webkit-scrollbar,
+.sales_viewtable tbody::-webkit-scrollbar,
+.Inv_viewtable tbody::-webkit-scrollbar,
+.closingStock_viewtable tbody::-webkit-scrollbar,
+.salesRegister_viewtable tbody::-webkit-scrollbar,
+.purchaseRegister_viewtable tbody::-webkit-scrollbar,
+.purchase_viewtable tbody::-webkit-scrollbar,
+.purchase_approvedtable tbody::-webkit-scrollbar,
+.ReorderlevelTable tbody::-webkit-scrollbar,
+.Mastpublish_table tbody::-webkit-scrollbar,
+.purchaseapprovedview_table tbody::-webkit-scrollbar,
+.Mastvendor_table tbody::-webkit-scrollbar {
+  width: 5px;
+}
+
+/* Track */
+.sales_table tbody::-webkit-scrollbar-track,
+.purchase_table tbody::-webkit-scrollbar-track,
+.searchTable tbody::-webkit-scrollbar-track,
+.sales_viewtable tbody::-webkit-scrollbar-track,
+.Inv_viewtable tbody::-webkit-scrollbar-track,
+.closingStock_viewtable tbody::-webkit-scrollbar-track,
+.salesRegister_viewtable tbody::-webkit-scrollbar-track,
+.purchaseRegister_viewtable tbody::-webkit-scrollbar-track,
+.purchase_viewtable tbody::-webkit-scrollbar-track,
+.purchase_approvedtable tbody::-webkit-scrollbar-track,
+.ReorderlevelTable tbody::-webkit-scrollbar-track,
+.Mastpublish_table tbody::-webkit-scrollbar-track,
+.purchaseapprovedview_table tbody::-webkit-scrollbar-track,
+.Mastvendor_table tbody::-webkit-scrollbar-track{
+  background: #fafafa; 
+}
+
+/* Handle */
+.sales_table tbody::-webkit-scrollbar-thumb,
+.purchase_table tbody::-webkit-scrollbar-thumb,
+.searchTable tbody::-webkit-scrollbar-thumb,
+.sales_viewtable tbody::-webkit-scrollbar-thumb,
+.Inv_viewtable tbody::-webkit-scrollbar-thumb,
+.closingStock_viewtable tbody::-webkit-scrollbar-thumb,
+.salesRegister_viewtable tbody::-webkit-scrollbar-thumb,
+.purchaseRegister_viewtable tbody::-webkit-scrollbar-thumb,
+.purchase_viewtable tbody::-webkit-scrollbar-thumb,
+.purchase_approvedtable tbody::-webkit-scrollbar-thumb,
+.ReorderlevelTable tbody::-webkit-scrollbar-thumb,
+.Mastpublish_table tbody::-webkit-scrollbar-thumb,
+.purchaseapprovedview_table tbody::-webkit-scrollbar-thumb,
+.Mastvendor_table tbody::-webkit-scrollbar-thumb{
+  background: #e8a302; 
+  transition: all 350ms ease;
+}
+
+/* Handle on hover */
+.sales_table tbody::-webkit-scrollbar-thumb:hover,
+.purchase_table tbody::-webkit-scrollbar-thumb:hover,
+.searchTable tbody::-webkit-scrollbar-thumb:hover,
+.sales_viewtable tbody::-webkit-scrollbar-thumb:hover,
+.Inv_viewtable tbody::-webkit-scrollbar-thumb:hover,
+.closingStock_viewtable tbody::-webkit-scrollbar-thumb:hover,
+.salesRegister_viewtable tbody::-webkit-scrollbar-thumb:hover,
+.purchaseRegister_viewtable tbody::-webkit-scrollbar-thumb:hover,
+.purchase_viewtable tbody::-webkit-scrollbar-thumb:hover,
+.purchase_approvedtable tbody::-webkit-scrollbar-thumb:hover,
+.ReorderlevelTable tbody::-webkit-scrollbar-thumb:hover,
+.Mastpublish_table tbody::-webkit-scrollbar-thumb:hover,
+.purchaseapprovedview_table tbody::-webkit-scrollbar-thumb:hover,
+.Mastvendor_table tbody::-webkit-scrollbar-thumb:hover{
+  background: #d19202; 
+  transition: all 350ms ease;
+}
+
+/*number spinner off*/
+input[type=number]::-webkit-outer-spin-button,
+input[type=number]::-webkit-inner-spin-button {
+    /* display: none; <- Crashes Chrome on hover */
+    -webkit-appearance: none;
+    margin: 0; /* <-- Apparently some margin are still there even though it's hidden */
+}
+
+input[type=number] {
+    -moz-appearance:textfield; /* Firefox */
+}
+
+.module_loadpageContainer{
+	height: 100%;
+    width: 100%;
+    position: absolute;
+}
+
+.navigation_path_container{
+	margin: 0.5% 0%;
+    background: #efefef;
+    border: 1px solid #dcdada;
+    padding: 0.3% 0.5%;
+}
+
+#breadCrumb_UL li {
+    display: inline;
+    font-size: 14px;
+}
+
+#breadCrumb_UL li{
+	display:inline-block;
+	padding:0px 2px;
+	-webkit-user-select: none; /* Safari 3.1+ */
+    -moz-user-select: none; /* Firefox 2+ */
+    -ms-user-select: none; /* IE 10+ */
+    user-select: none; /* Standard syntax */
+}
+
+#breadCrumb_UL li:last-child,
+.listSlasher{
+	pointer-events:none;
+    opacity:0.6;  
+}
+
+#breadCrumb_UL li:hover{
+	cursor:pointer;
+}
+
+.listSlasher{
+	padding:0px 5px;
+}
+
+.align_right{
+	text-align:right;
+}
+
+.align_center{
+	text-align:center;
+}
+.module_HeaderContainer{
+	    height: 12em;
+    
+}
+.module_headImgdiv{
+	height: 100%;
+    width: 100%;
+    text-align: center;
+
+}
+.header_Imgcontainer img{
+	width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+.module_loginbodyContainer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    background: #e9faff;
+   /* background:#d1f688;*/
+    height: 25em;
+}
+.login_boxContainer{
+	 width: 20%;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 20px 0px rgba(0, 0, 0, 0.1);
+    padding: 40px;
+ 
+}
+.login_DetDiv{
+	width:100%;
+	
+}
+
+.logoutBtn{
+	float: right;
+    display: inline-block;
+    font-size: 4vh;
+    padding: 1vh;
+    margin-left: 2%;
+    cursor:pointer;
+    transition: all 350ms ease;
+}
+
+.logoutBtn:hover{
+	background:red;
+	transition: all 350ms ease;
+}
+
+.Log_head{
+	display: block;
+    font-family: OpenSans-Regular;
+    font-size: 30px;
+    color: #555555;
+    line-height: 1.2;
+    text-align: center;
+    padding-bottom: 5%;
+}
+.Login_rowDiv{
+	    width: 100%;
+   		position: relative;
+   	 	background-color: #fff;
+        padding-bottom: 5%;
+        text-align: center;
+}
+.column_valuecontroler {
+    padding: 5px;
+    font-size: 15px;
+    width: 100%;
+    border-radius: 3px;
+    color: #666;
+    border: 1px solid #ccc;
+    line-height: 1.5;
+    margin: 0;
+    box-sizing: border-box;
+}
+.Login_rowDiv button{
+    display: inline-block;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5em 8em;
+    background-color: #57b846;
+    font-size: 12px;
+    color: #fff;
+    text-transform: uppercase;
+    transition: all 0.4s;
+    border: none;
+    border-radius: 8px;
+    outline:none;
+}
+.Login_rowDiv button:hover{
+	cursor:pointer;
+	background-color: #1b3815;
+}
+.Login_rowDiv span{
+    font-size: 15px;
+    line-height: 1.4;
+    color: #999999;
+    text-decoration: none;
+}
+.Login_rowDiv  a{
+    font-size: 15px;
+    line-height: 1.4;
+    color: #4272d7;
+     text-decoration: none;
+}
+
+.Login_rowDiv  a:hover
+{
+text-decoration: underline;
+}
+.Logcontent_header span {
+    color: #fff;
+    border-radius: 50%;
+    margin: 0 auto;
+    font-size: 30px;
+    padding: 5px;
+    margin-right: 1%;
+}
+
+.Logcontent_header{
+	border-bottom: 2px solid darkseagreen;
+    width: 100%;
+    height: 100%;
+    margin-bottom: 10%;
+    text-align: center;
+    background: midnightblue;
+    border-radius: 6px;
+}
+
+.AVG-HeaderMenuBtn{
+	display:inline-block;
+	width:10%;
+	transition: all 350ms ease;
+	padding: 5px 10px;
+}
+
+.AVG-headerMenuContainer{
+	background: #345600;
+    color: #fff;
+   /*  padding: 0.6% 0.5%; */
+   height: 6vh;
+   position: relative;
+}
+
+.AVG-HeaderMenuBtn:hover{
+	background:#223800;
+	transition: all 350ms ease;
+	cursor:pointer;
+	color:#e8a302;
+}
+
+.menuDD_container > div{
+	position:absolute;
+	width:15%;
+	top:60px;
+	background:#a1c643;
+	display:none;
+	z-index: 100;
+}
+
+.menuDD_container ul li {
+	padding: 5px;
+    border-bottom: 1px solid #345600;
+    transition: all 350ms ease;
+}
+
+.menuDD_container ul li:hover{
+	transition: all 350ms ease;
+	background-color:#e8a302;
+	cursor:pointer;
+}
+
+ul{
+	padding:0;
+	margin:0;
+	list-style-type:none;
+}
+
+.AVG-moduleLoadingSection{
+	    height: 100%;
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    display:none;
+}
+
+.avg_loader{
+	height: 90.5%;
+    background: #fafafa;
+    margin: 0;
+    padding: 10px;
+
+}
+.module_bodycontainer{
+	padding: 2% 7%;
+}
+
+.modulePage,
+.moduleContainer{
+	height:97%;
+	outline:none;
+}
+
+.moduleHeader{
+	border-bottom: 3px solid #a1c643;
+    height: 6%;
+}
+
+.storeName{
+	font-size: 3vh;
+    color: #fff;
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    left: 2%;
+    transform: translate(0%,-50%);
+}
+
+.storeAddress{
+	    display: inline-block;
+    float: right;
+    font-size: 2vh;
+    text-align: right;
+    color: #fff;
+    height: 6vh;
+    padding-top: 0.3%;
+}
+
+.customerDetailSection{
+	width: 98%;
+    margin: auto;
+    margin-top: 0.2%;
+    padding: 5px 6px;
+    color: #fff;
+    background: #345600;
+    border-radius: 3px 3px 0px 0px;
+    height: 19%;
+}
+
+.customerDetailSubDiv{
+	display: inline-block;
+    float: left;
+    padding: 3px 0px;
+    background: #a1c643;
+    vertical-align:top;
+    height: 11.5vh;
+}
+
+.customerDetailWrapper::after,
+.customerDetSubRow::after,
+.modulePaymentWrapper::after,
+.salesPaymentRow::after,
+.approvedpurtRow::after,
+.inventory_row::after,
+.avgFormModify_row::after,
+.landing_icon_row::after,
+.iconWrapper::after,
+.salesRegisterDate::after,
+.salesRegisterDateDiv::after,
+.salesRegister_viewtable tfoot::after,
+.purchaseRegister_viewtable tfoot::after{
+	content: " ";
+    display: block;
+    height: 0;
+    clear: both;
+}
+
+.custAddrDiv{
+	width:50%;
+}
+
+.custContactDiv{
+	width:30%;
+}
+
+.custDetDateDiv{
+	width:20%;
+}
+
+.customerDetLabel,
+.customerDetValue{
+	display:inline-block;
+	float:left;
+}
+
+.customerDetLabel{
+	width: 20%;
+    color: #434343;
+    font-size: 2.5vh;
+}
+
+.customerDetValue{
+	width:80%;
+}
+
+.textValueControl{
+	width:95%;
+	padding-left:5px;
+	outline: none;
+    border-radius: 2px;
+    border: none;
+    height: 3vh;
+    transition: all 350ms ease;
+}
+
+.textValueControl:focus{
+	background:#ffe5b3 !important;
+	transition: all 350ms ease;
+}
+.selectValueControl{
+	padding-left: 5px;
+    outline: none;
+    border-radius: 2px;
+    border: none;
+    height: 3vh !important;
+    transition: all 350ms ease;
+    height: 3.4vh !important;
+    width: 95.8%;
+}
+
+.selectValueControl:focus{
+	background:#ffe5b3 !important;
+	transition: all 350ms ease;
+}
+
+.customTable .textValueControl:focus{
+	background:#51b3ff !important;
+	transition: all 350ms ease;
+}
+
+
+.customTable td{
+	white-space: nowrap;
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+.customTable tbody tr:hover td{
+	background:#f5e94a;
+}
+
+
+.customerDetSubWrapper{
+	padding-left:2%;
+}
+
+.custDetCity,
+.custDetState{
+	width:38%;
+	float:left;
+}
+
+.custDetPincode{
+	width:22%;
+	float:left;
+}
+
+.custDetCity .customerDetLabel{
+	width: 52.5%;
+}
+
+.custDetCity .customerDetValue{
+	width: 45%;
+}
+
+.custDetState .customerDetLabel{
+	width: 20%;
+	text-align: center;
+}
+
+.custDetState .customerDetValue{
+	width: 75%;
+}
+
+.custDetPincode .customerDetLabel{
+	width: 51%;
+}
+
+.custDetPincode .customerDetValue{
+	width: 41%;
+}
+
+
+.cusDetDate .customerDetLabel,
+.cusDetOrdNo .customerDetLabel,
+.cusDetInvNo .customerDetLabel{
+	width:40%;
+}
+.custDetPhone .customerDetLabel,
+.custDetEmail .customerDetLabel{
+	width:20%;
+}
+
+.cusDetDate .customerDetValue,
+.cusDetOrdNo .customerDetValue,
+.cusDetInvNo .customerDetValue{
+	width:60%;
+}
+
+.custDetPhone .customerDetValue,
+.custDetEmail .customerDetValue{
+	width:80%;
+}
+
+/* New Invoice Css Changes */
+.custAddSplitRow .custDetCity{
+	width:38%;
+	float:left;
+}
+.custAddSplitRow .custDetState{
+	width:44%;
+	float:left;
+}
+.custAddSplitRow .custDetCountry{
+	width:32%;
+	float:left;
+}
+.custAddSplitRow .custAdderess{
+	width:60%;
+	float:left;
+}
+.custAddSplitRow .custDetPincode{
+	width:22%;
+	float:left;
+}
+.custAddSplitRow .custAdderess .customerDetLabel{
+	width: 33.2%;
+}
+.custAddSplitRow .custAdderess .customerDetValue{
+	width: 60%;
+}
+.custAddSplitRow .custDetCity .customerDetLabel{
+	width: 25%;
+}
+
+.custAddSplitRow .custDetCity .customerDetValue{
+	width: 73%;
+}
+
+.custAddSplitRow .custDetState .customerDetLabel{
+	width: 45.4%;
+	text-align: left;
+}
+
+.custAddSplitRow .custDetState .customerDetValue{
+	width: 48%;
+}
+
+.custAddSplitRow .custDetPincode .customerDetLabel{
+	width: 51%;
+}
+
+.custAddSplitRow .custDetPincode .customerDetValue{
+	width: 41%;
+}
+
+.custAddSplitRow .custDetCountry .customerDetLabel{
+	width: 27%;
+}
+.custAddSplitRow .custDetCountry .customerDetValue{
+	width: 72%;
+}
+
+.customerDetSubRow{
+	margin: 0.5vh 0px;
+}
+
+/* .moduleBody{
+	height:94%;
+} */
+
+.SectionHeader{
+	height:20%;
+}
+
+.customerDetailWrapper{
+	height:80%;
+}
+
+.moduleTableSection{
+	padding: 5px;
+    background: #a1c643;
+    width: 98%;
+    margin: auto;
+    border: 1px solid #a1c643;
+    height: 43%;
+}
+
+.customTable{
+	width:100%;
+	display: block;
+    white-space: nowrap;
+    border-collapse: collapse;
+}
+
+.customTable tbody{
+	display:block;
+}
+
+.customTable thead,
+.customTable tbody tr {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+}
+
+.customTable tfoot{
+	display:block;
+	padding:3px;
+	background:#a1c643;
+}
+
+.scroll_width{
+	width:5px;
+}
+
+.customTable thead{
+	background:#345600;
+	color:#fff;
+}
+
+th{
+	font-weight:lighter;
+	text-align:left;
+}
+
+.sales_table tbody{
+	height:31vh;
+	background:#fafafa;
+	overflow-y: scroll;
+	overflow-x:hidden;
+}
+
+.modulePaymentSection{
+	padding:5px;
+	background:#345600;
+	width: 98%;
+    margin: auto;
+    border:1px solid #345600;
+   /*  height: 34%; */
+    border-radius: 0px 0px 3px 3px;
+}
+
+.product_code{
+	width:10%;
+}
+
+.product_desc{
+	width:49%;
+}
+.product_SNo{
+	width:5%;
+}
+.product_price,
+.product_qty,
+.product_disc,
+.product_value,
+.product_actqty,
+.product_discPrice{
+	width:6%;
+}
+
+.modulePaymentWrapper > div{
+	display:inline-block;
+	float:left;
+}
+
+.salesPaymentLeft{
+	width:22%;
+}
+
+.salesPaymentLeft .salesPay_value select{
+	width:90%;
+}
+
+.salesPaymentRight{
+	width:18%;
+}
+
+.salesPayment_addressContainer{
+	width:30%;
+}
+
+.salesPaymentMiddle{
+	width:30%;
+}
+
+.salesPaymentRow > div{
+	display:inline-block;
+	float:left;
+}
+.approvedpurtRow > div{
+	display:inline-block;
+	float:left;
+}
+.salesPay_label{
+	width:45%;
+	color:#fff;
+}
+.purchappr_label{
+	width:13%;
+	color: white;
+}
+.purchappr_value{
+	width:60%;
+}
+.salesPay_value{
+	width:55%;
+}
+
+.salesPaymentRow,
+.approvedpurtRow{
+	margin:0.5vh 0px;
+}
+
+.paymentOptionWrapper > div{
+	display:none;
+}
+
+.pay_chqNum{
+	width:50%;
+}
+
+.pay_date{
+	width:20%;
+}
+
+.medium_length{
+	width:62%;
+}
+
+.small_length{
+	width:20%;
+}
+
+#st_cardType{
+	width:97%;
+}
+
+.salesPaymentRight .salesPay_label{
+	width:61%;
+	text-align: right;
+    padding-right: 5%;
+}
+
+.salesPaymentRight .salesPay_value {
+	width: 34%;
+}
+
+.menuHighlighter{
+	background:#e8a302 !important;
+	color:#fff !important;
+}
+
+.payMode select,
+.purApproved select,
+.deliveryMode select{
+	width:70%;
+}
+
+.customTable tbody tr:nth-child(even) input{
+	background:#fbffc6;
+} 
+
+.customTable tbody tr:nth-child(odd) input{
+	background:#fff;
+}
+
+tbody .textValueControl{
+	width:100%;
+	border: 1px solid #ddd;
+}
+
+.product_search{
+	font-size: 12px;
+    background: #a1c643;
+    padding: 0.2% 5px;
+    margin-left: 1%;
+    border-radius: 2px;
+    transition: all 350ms ease;
+}
+
+.product_search:hover{
+	background:#e8a302;
+	transition: all 350ms ease;
+	cursor:pointer;
+}
+
+.search_container{
+	position:absolute;
+	left:0;
+	top:0;
+	background:rgba(67,67,67,0.9);
+	width:100%;
+	height:100%;
+}
+.reorderlevel_container,
+.receivedQty_container,
+.Publishernewmodifypopup{
+	position:absolute;
+	left:0;
+	top:0;
+	background:rgba(67,67,67,0.9);
+	width:100%;
+	height:100%;
+	display:none;
+}
+.closePopup,
+.closereorderPopup,
+.closeReceQtyPopup,
+.closePublishPopup{
+	position: absolute;
+    color: #fff;
+    right: 3%;
+    top: 2%;
+    padding: 5px;
+    transition: all 350ms ease;
+    border:1px solid transparent;
+}
+
+.closePopup:hover,
+.closereorderPopup:hover,
+.closeReceQtyPopup:hover,
+.closePublishPopup:hover{
+	border-color:#fff;
+	background:rgba(255, 0, 0,0.7);
+	cursor:pointer;
+}
+
+.searchTableWrapper,
+.ReorderTableWrapper{
+	height: 80%;
+    position: absolute;
+    top: 50%;
+    width: 85%;
+    background: #fafafa;
+    border-radius: 3px;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.ReceQtyPopupWrapper{
+	height:18%;
+    position: absolute;
+    top: 50%;
+    width: 22%;
+    background: #fafafa;
+    border-radius: 3px;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.PublisherPopupWrapper{
+	height:65%;
+    position: absolute;
+    top: 50%;
+    width: 60%;
+    background: #fafafa;
+    border-radius: 3px;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.searchInputContainer,
+.ReorderHeaderContainer,
+.ReceQtyHeaderContainer{
+	padding: 5px;
+    text-align: left;
+    background: #a1c643;
+}
+
+.searchInputContainer input{
+	border:1px solid #ddd;
+	height: 1.5em;
+	border-radius: 3px;
+	padding-left:5px;
+}
+
+.searchTable,
+.ReorderlevelTable{
+	height: 87%;
+    width: 99%;
+    margin: auto;
+    padding: 5px;
+}
+.ReceQtyPopupBody{
+	height: 88%;
+    width: 97%;
+    margin: auto;
+    padding: 5px;
+}
+.PublisherPopupBody{
+	height: 88%;
+    width: 99%;
+    margin: auto;
+    padding: 5px;
+}
+/* .searchTable table{
+	margin-top: 1em;
+} */
+
+.searchTable tbody,
+.ReorderlevelTable tbody{
+	height: 24em;
+    overflow-y: scroll;
+    border: 1px solid #ddd;
+    background: #fff;
+}
+
+.searchTable tbody tr td,
+.ReorderlevelTable tbody tr td{
+    padding: 0.3em;
+}
+
+.searchTable thead,
+.ReorderlevelTable thead{
+	background: #e8a302;
+}
+
+.searchTable thead th,
+.ReorderlevelTable thead th{
+	padding: 2px 0px 5px 5px;
+}
+
+.searchTable tbody tr:nth-child(even) td,
+.ReorderlevelTable tbody tr:nth-child(even) td{
+	background:#faffd4;
+}
+
+.tableCheckmarker{
+	width:5%;
+}
+
+.search_salesCode,
+.search_salesOrdQty,
+.search_salesPrice{
+	width:10%;
+}
+
+.search_salesDesc{
+	width:40%;
+}
+
+.search_salesPublisher{
+	width:width:25%;
+}
+
+.searchTable_footer,
+.ReorderlevelTable_footer,
+.ReceQty_footer,
+.Publisher_footer{
+	background: #345600;
+    height: 2em;
+    text-align:center;
+    position:relative;
+}
+
+.searchTable_footer button,
+.ReorderlevelTable_footer button{
+	margin-top: 0.5%;
+}
+.ReceQty_footer button{
+	margin-top: 2%;
+}
+.Publisher_footer button{
+	margin-top:0.7%;
+}
+.popupContainer{
+	display:none;
+}
+
+.popup_title{
+    color: #fff;
+}
+
+.reorder_salesCode{
+	width:15%
+}
+.reorder_salesDesc{
+	width:55%
+}
+.reorder_salesreorderlevel,
+.search_salesavailablequantity{
+	width:15%;
+}
+
+			/* avg sales view table CSS -dinesh*/
+
+.salesViewTableSection,
+.InventoryViewTableSection,
+.salesRegisterViewTableSection,
+.purchaseViewTableSection,
+.purchaseRegisterViewTableSection,
+.MastPublishTableSection,
+.MastVendorTableSection{
+	padding: 5px;
+    width: 98%;
+    margin: auto;
+    height: 90%;
+}
+.salespageviewwrapper,
+.Inventorypageviewwrapper,
+.salesRegisterviewwrapper,
+.purchasepageviewwrapper,
+.purchaseRegisterviewwrapper,
+.MastPublishTableviewwrapper,
+.MastVendorTableviewwrapper{
+	background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    padding: 5px;
+}
+.sales_viewtable tbody,
+.Inv_viewtable tbody,
+.closingStock_viewtable tbody,
+.purchase_viewtable tbody,
+.purchase_approvedtable tbody,
+.Mastpublish_table tbody,
+.Mastvendor_table tbody{
+	height:65vh;
+	background:#fafafa;
+	overflow-y: scroll;
+	overflow-x:hidden;
+}
+
+.salesRegister_viewtable tbody,
+.purchaseRegister_viewtable tbody{
+	height:68vh;
+	background:#fafafa;
+	overflow-y: scroll;
+	overflow-x:hidden;
+}
+.sales_viewtable tbody td,
+.Inv_viewtable tbody td,
+.closingStock_viewtable tbody td,
+.salesRegister_viewtable tbody td,
+.purchaseRegister_viewtable tbody td,
+.purchase_viewtable tbody td,
+.purchase_approvedtable tbody td,
+.Mastpublish_table tbody td,
+.Mastvendor_table tbody td{
+	font-size: 13px;
+    padding: 5px 0px 0px 3px;
+    border:1px solid #ddd;	
+}
+
+/* .sales_viewtable tbody tr,
+.Inv_viewtable tbody tr,
+.closingStock_viewtable tbody tr,
+.salesRegister_viewtable tbody tr,
+.purchaseRegister_viewtable tbody tr,
+.purchase_viewtable tbody tr,
+.purchase_approvedtable tbody tr,
+.Mastpublish_table tbody tr,
+.Mastvendor_table tbody tr{
+	border-bottom:1px solid #ddd;	
+}
+ */
+.sales_viewtable tbody tr:nth-child(even),
+.Inv_viewtable tbody tr:nth-child(even),
+.closingStock_viewtable tbody tr:nth-child(even),
+.salesRegister_viewtable tbody tr:nth-child(even),
+.purchaseRegister_viewtable tbody tr:nth-child(even),
+.purchase_viewtable tbody tr:nth-child(even),
+.purchase_approvedtable tbody tr:nth-child(even),
+.Mastpublish_table tbody tr:nth-child(even),
+.Mastvendor_table tbody tr:nth-child(even){
+	background:#efffc9;
+}
+
+.sales_viewtable tbody tr:nth-child(odd),
+.Inv_viewtable tbody tr:nth-child(odd),
+.closingStock_viewtable tbody tr:nth-child(odd),
+.salesRegister_viewtable tbody tr:nth-child(odd),
+.purchaseRegister_viewtable tbody tr:nth-child(odd),
+.purchase_viewtable tbody tr:nth-child(odd),
+.purchase_approvedtable tbody tr:nth-child(odd),
+.Mastpublish_table tbody tr:nth-child(odd),
+.Mastvendor_table tbody tr:nth-child(odd){
+	background:#fff;
+}
+
+.invoice_num,
+.invoice_date,
+.invoice_value,
+.invoice_status{
+	width:15%;
+}
+.invoice_custname{
+	width:30%;
+}
+.invoice_view{
+	width:10%;
+	text-align:center;
+}	
+.invoice_viewsub{
+	width:5%;
+	text-align:center;
+}
+.salesViewNewBtnSection,
+.InventoryViewNewBtnSection,
+.purchaseNewBtnSection,
+.MastPublishNewBtnSection,
+.MastVendorNewBtnSection{
+	padding: 5px;
+    width: 98%;
+    margin: auto;
+    text-align: right;
+}
+.salesViewNewBtnSection button,
+.InventoryViewNewBtnSection button,
+.purchaseNewBtnSection button,
+.MastPublishNewBtnSection button,
+.MastVendorNewBtnSection button{
+	background: #f60 !important;
+    box-shadow: none;
+    color: #fff;
+    text-shadow: none;
+    font-size: 12px;
+    border: none;
+    padding: 4px 11px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+.invoice_viewsub a,
+.inventory_view a,
+.purinvoice_viewsub a{
+	color: #337ab7;
+    text-decoration: none;
+    font-size: 14px;
+}
+.invoice_viewsub a:hover,
+.inventory_view a:hover,
+.purinvoice_viewsub a:hover{
+	text-decoration: underline;
+	cursor:pointer
+}
+.salesbtncontainer,
+.purpapprovedbtnContainer{
+	text-align: center;
+    width: 99%;
+    margin: auto;
+    padding: 5px 0px;
+    background: #a1c643;
+}
+
+.moduleFooterContainer{
+	text-align: center;
+    width: 100%;
+    margin: auto;
+    padding: 5px 0px;
+    background: #a1c643;
+}
+.salesbtncontainer button,
+.moduleFooterContainer button,
+.purpapprovedbtnContainer button{
+	background: #345600 ;
+    box-shadow: none;
+    color: #fff;
+    text-shadow: none;
+    font-size: 15px;
+    border: none;
+    padding: 4px 20px;
+    border-radius: 3px;
+    cursor: pointer;
+    transition: all 350ms ease;
+}
+
+.salesbtncontainer button:hover,
+.moduleFooterContainer button:hover,
+.purpapprovedbtnContainer button:hover{
+	background:#e8a302;
+	transition: all 350ms ease;
+}
+
+
+			/* Alert Container CSS */
+			
+ /*Alert Screen*/
+
+.alert_container.disableScreen,
+.confirmAlert_container.disableScreen,.saveConfirmAlert_container.disableScreen
+{
+    background: rgba(0,0,0,0.8);
+    z-index:99999;
+    position: fixed;
+    top: 0;
+    left:0;
+    width: 100%;
+    height: 100%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+/*     transition: all 350ms ease; */
+}
+
+.alert_container.disableScreen:focus{
+    outline:block;
+}
+
+.alert_container,
+.confirmAlert_container,.saveConfirmAlert_container
+{
+    display:none;
+}
+
+.alertHeader,.alertfooter,
+.confirmAlertHeader,.confirmAlertfooter,.saveConfirmAlertHeader,.saveConfirmAlertfooter
+{
+    background:crimson;
+    color:#fff;
+}
+.alertfooter,.alertbody,
+.confirmAlertfooter,.confirmAlertbody,.saveConfirmAlertfooter,.saveConfirmAlertbody
+{
+    text-align:center;
+}
+
+.alertbody,
+.confirmAlertbody,
+.saveConfirmAlertbody
+{
+    background:#fff;
+    height:5em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+.alertfooter button,
+.confirmAlertfooter button,
+.saveConfirmAlertfooter button
+{
+    color:#333;
+}
+
+.alert_wrapper,
+.confirmAlert_wrapper,
+.saveConfirmAlert_wrapper
+{
+    width:40%;
+}
+.alert_wrapper > div,
+.confirmAlert_wrapper > div,
+.saveConfirmAlert_wrapper > div{
+    padding:5px;
+}
+
+.alertHeader > span,
+.confirmAlertHeader > span,.saveConfirmAlertHeader > span,
+.student_Add_alertHeader > span{
+    margin:0px 5px;
+}
+
+.alert_container_close,
+.confirmAlert_container_close,
+.saveConfirmAlert_container_close
+{
+    padding: 0.3% 0.7%;
+    border: 2px solid gainsboro;
+    position: relative;
+    float: right;
+    right: 1%;
+    top: 1.5%;
+/*     transition: all 350ms ease; */
+    border-radius: 50%;
+    
+}
+
+.alert_container_close i,
+.confirmAlert_container_close i,
+.saveConfirmAlert_container_close i
+{
+    color:#fff;
+}
+.alert_container_close:hover,
+.confirmAlert_container_close:hover,
+.saveConfirmAlert_container_close:hover
+{
+    border-radius:0%;
+    cursor:pointer;
+    transition: all 350ms ease;
+    background:#ce0e0e;
+}
+
+.alert_container_close:active,
+.confirmAlert_container_close:active,.saveConfirmAlert_container_close:active{
+    background:#700101;
+    transition: all 350ms ease;
+}
+ 
+#avg_cancelbtn{
+	float: right;
+    position: relative;
+    left: -1%;
+}
+ 
+ .salesPaymentRight,
+ .salesPayment_addressContainer{
+ 	float:right !important;
+ }
+
+ .salesPayment_addressContainer{
+ 	color:#fff;
+ }
+ 
+ .salesPaymentMiddle .salesPay_label{
+ 	width:38%;
+ }
+ 
+ .customTable thead th input{
+ 	border:none;
+ 	padding: 3px 3px 3px 5px;
+ }
+ 
+ .inv_viewTab_code,
+ .inv_viewTab_sellprice,
+ .inv_viewTab_avlQty,
+ .inv_viewTab_Itmcode{
+ 	width:10%;
+ }
+ .inv_viewTab_desc,
+ .inv_viewTab_publish{
+ 	width:27.5%;
+ }
+ 
+ .inventory_view{
+ 	width:5%;
+ }
+ 
+ .inventory_smallDiv{
+ 	width:33%;
+ 	float:left;
+ }
+ .inventory_mediumDiv{
+ 	width:50%;
+ 	float:left;
+ }
+ 
+ .inventory_largeDiv{
+ 	width:100%;
+ }
+ 
+ .inventory_largeDiv .inventoryForm_label.align_right{
+ 	padding-right:1%;
+ }
+ 
+ .inventory_row{
+ padding:1.4% 2%;
+ }
+ 
+ .inventory_row:nth-child(even){
+ 	background: #efefef;
+ }
+ 
+ .inventoryForm_value input{
+ 	width: 95%;
+    border: 1px solid #ddd;
+    height: 4vh;
+    padding-left: 5px;
+    outline: none;
+ }
+ 
+ .inventoryForm_value select{
+ 	width: 96%;
+    border: 1px solid #ddd;
+    height: 4.5vh;
+    padding-left: 5px;
+    outline: none;
+ }
+ 
+ .inventory_largeDiv input{
+ 	width:97.5%;
+ }
+ 
+  .inventory_largeDiv .inventoryForm_label{
+ 		display: inline-block;
+	    width: 10.5%;
+	    padding-left: 1.5%;
+ } 
+ 
+ .inventory_largeDiv .inventoryForm_value{
+ 	display:inline-block;
+ 	width: 85.5%;
+ }
+ 
+ .inventory_smallDiv .inventoryForm_label{
+ 	display: inline-block;
+    width: 32%;
+    padding-left: 5%;
+ }
+ 
+ .inventory_smallDiv .inventoryForm_value{
+ 	display:inline-block;
+ 	width:56%;
+ }
+ 
+ .inventory_mediumDiv .inventoryForm_label{
+ 	display: inline-block;
+    width: 32%;
+    padding-left: 5%;
+ }
+ 
+ .inventory_mediumDiv .inventoryForm_value{
+ 	display:inline-block;
+ 	width:56%;
+ }
+ 
+ .inventory_publishedCode{
+ 	width:20.5% !important;
+ }
+ 
+ .inventory_publishedCodeDesc{
+ 	width:76% !important;
+ }
+ 
+ .landing_container{
+ 	background: #fff;
+ 	height:96%;
+ 	width:100%;
+ 	border: 1px solid #ddd;
+ 	    position: relative;
+ }
+ 
+ .landing_icon_row{
+ 	height: 33%;
+    position: absolute;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    left: 50%;
+    width: 98%;
+ }
+ 
+ .landing_icon_row > div.icon_div_wrapper{
+ 	width: 33.3%;
+    height: 100%;
+    float: left;
+    text-align:center;
+ }
+ 
+ .icon_container{
+	display: inline-block;
+    width: 40%;
+    height: 90%;
+    vertical-align:top;
+    transition: all 350ms ease;
+ }
+ 
+ .iconWrapper{
+ 	width: 100%;
+    height: 100%;
+    position: relative;
+   // z-index:99;
+ }
+ 
+ .iconWrapper > div{
+ 	cursor:pointer;
+ }
+ 
+ .icon_detailer{
+ 	width: 0%;
+    display: inline-block;
+    height: 90%;
+    vertical-align: top;
+    position: relative;
+    left: -0.5%;
+    transition: all 350ms ease;
+ }
+ 
+ .icon_detailer_masker{
+ 	position:absolute;
+ 	top:0;
+ 	left:0;
+ 	background:black;
+ 	opacity:0.8;
+ 	width:100%;
+ 	height:100%;
+ }
+ 
+ .icon_header{
+ 	height:20%;
+ 	background:#345600;
+ 	color:#fff;
+ 	position:relative;
+ }
+ 
+ .icon_header span{
+ 	position:absolute;
+ 	top:50%;
+ 	left:50%;
+ 	transform:translate(-50%,-50%);
+ 	width:100%;
+ }
+ 
+ .icon_box{
+ 	height:80%;
+ 	border: 1px solid #345600;
+ 	position:relative;
+ }
+ 
+ .icon_box i{
+ 	position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: #ddd;
+    font-size: 12vh;
+ }
+ 
+ .sales_detailer{
+ 	background-image: url(../assets/images/sales_cash.jpg);
+ 	background-position: center;
+    background-size: cover;
+ }
+ 
+ .inventory_detailer,
+ .masters_detailer{
+ 	background-image: url(../assets/images/inventory.jpg);
+ 	background-position: center;
+    background-size: cover;
+ }
+ .publish_detailer{
+ 	background-image: url(../assets/images/publishimage.jpg);
+ 	background-position: center;
+    background-size: cover;
+ 
+ }
+ 
+ .settings_detailer{
+ 	background-image: url(../assets/images/settingsimage.jpg);
+ 	background-position: center;
+    background-size: cover;
+ 
+ }
+ 
+ .report_detailer{
+ 	background-image: url(../assets/images/report.jpg);
+ 	background-position: center;
+    background-size: cover;
+ }
+ 
+ .detailer_content{
+ 	position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    color: #fff;
+    font-style: italic;
+    font-family: 'Lato', sans-serif;
+    text-align: center;
+    width: 90%;
+    display:none;
+ }
+ 
+ .linker_row > div{
+ 	width:33%;
+ 	display:inline-block;
+ 	vertical-align:top;
+ 	margin-bottom:2%;
+ }
+ 
+ .linker_container{
+ 	margin:2% 2% 0% 2%;
+ }
+ 
+ .linker_row{
+ 	margin: 1em 0em;
+ }
+ 
+ .linker_div a{
+ 	color: #1453ba;
+    border-bottom: 1px solid #1453ba;
+ }
+ 
+ .linker_div a:hover{
+ 	color:#09347a;
+ 	cursor:pointer;
+ }
+ .linker_desc{
+ 	font-style: italic;
+    color: #999;
+    font-size: 14px;
+    padding: 1% 0%;
+ }
+ .inventoryForm_header{
+ 	padding: 5px;
+    background: #a1c643;
+    color:#fff;
+ }
+ .inventoryFormWrapper{
+ 	background: #fff;
+    width: 98%;
+    margin: 1%;
+    border: 1px solid #ddd;
+ } 
+ 
+ .inventoryForm_label.align_right{
+ 	padding-right:3%;
+ }
+ 
+ 			/* closingStock_viewtable CSS */
+ 			
+.inv_ClosStock_code,
+.inv_ClosStock_publish{
+	width:15%;	
+}
+.inv_ClosStock_desc{
+	width:30%;
+}
+.inv_ClosStock_cost,
+.inv_ClosStock_sellingcost,
+.inv_ClosStock_priceeffedate,
+.inv_ClosStock_closingstock{
+	width:10%;
+}
+#ClosingStockInventoryDetails thead th,
+#ClosingStockInventoryDetails tbody td {
+    padding: 2px 0px 5px 5px;
+}
+#ClosingStockInventoryDetails thead th input{
+    width:70%;
+}
+#ClosingStockInventoryDetails tbody td input{
+	width:68%;
+}
+
+.salesRegisterDateDiv{
+	width:20%;
+	float:left;
+}
+
+.salesRegisterDateDiv > div{
+	float:left;
+}
+
+.salesRegDateLabel{
+	width: 35%;
+    text-align: center;
+}
+
+.salesRegDateValue{
+	width:65%;
+}
+
+.salesPayment_addressContainer > div {
+    height: 4vh;
+}
+
+.addr_line4 input,
+.addr_line2 input{
+	width: 46%;
+    margin-right: 2%;
+}
+
+.shippingAddress_confirmation input{
+	vertical-align:middle;
+}
+
+.shippingAddress_confirmation{
+	color:#fff;
+	display:none;
+}
+
+.salesRegisterModuleContainer{
+	height:93%;
+} 
+
+.salesReg_invDate,
+.salesReg_ttl_amt,
+.salesReg_Pkg_Fwd,
+.salesReg_books,
+.salesReg_photos,
+.salesReg_cds,
+.salesReg_beeds{
+	width:8%;
+}
+
+.salesReg_invNo,
+.salesReg_payMode,
+.salesReg_payRef{
+	width:14.6%;
+}
+
+.salesRegister_viewtable tfoot,
+.purchaseRegister_viewtable tfoot{
+	width: 99.5%;
+    display: block;
+    padding: 5px;
+    background: #345600;
+}
+
+.salesRegister_viewtable tfoot tr,
+.purchaseRegister_viewtable tfoot tr{
+	float:right;
+}
+
+.salesRegister_viewtable tfoot button,
+.purchaseRegister_viewtable tfoot button{
+	background: #a1c643;
+    border: none;
+    font-size: 18px;
+    padding: 2px 15px;
+}
+
+.loading_container{
+	position:absolute;
+	width:100%;
+	height:100%;
+	background:rgba(67,67,67,0.8);
+	top:0;
+	left:0;	
+	display:none;
+}
+
+.loading_container span{
+	font-size: 12vh;
+    color: #fff;
+    position:relative;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+
+.Tr-highlighter{
+	background:#f5e94a !important;
+}
+
+
+	/* purchase pages CSS -Dinesh */
+
+.purinvoice_num
+{
+	width:15%;
+}
+.purinvoice_date,
+.purinvoice_value,
+.purinvoice_view,
+.purinvoice_status{
+	width:10%;
+}
+.purinvoice_viewsub{
+	width: 5%;
+	text-align: center;
+}
+.purinvoice_custname{
+	width:45%;
+}
+.purproduct_code{
+	width:10%;
+}
+
+.purproduct_desc{
+	width:35%;
+}
+.purproduct_SNo{
+	width:5%;
+}
+.purproduct_price,
+.purproduct_actqty,
+.purproduct_qty,
+.purproduct_recqty,
+.purproduct_value
+{
+	width:10%;
+}
+.purchase_table tbody{
+	height:40vh;
+	background:#fafafa;
+	overflow-y: scroll;
+	overflow-x:hidden;
+}
+.purchaseapprovedview_table tbody{
+	height:48vh;
+	background:#fafafa;
+	overflow-y: scroll;
+	overflow-x:hidden;
+}
+
+#BookpurchaseDetailsmailprint,
+.approvedchaseDetailsmailprint {
+    float: right;
+    position: relative;
+    left: -1%;
+    margin-left:3px;
+}
+
+.purchReg_ordDate,
+.purchReg_ttl_amt,
+.purchReg_books,
+.purchReg_photos,
+.purchReg_cds,
+.purchReg_beeds{
+	width:8%;
+}
+.purchReg_ordNo,
+.purchReg_payMode,
+.purchReg_payRef{
+	width:17.3%;
+}
+
+
+.ReceQtypop_Inp{
+	display: inline-block;
+    padding: 3px 0px;
+    background: #a1c643;
+    vertical-align: top;
+    height: 14.5vh;
+    width:100%;
+}
+.Publishpop_Inp{
+	display: inline-block;
+    padding: 3px 0px;
+    background: #9ab76e;
+    vertical-align: top;
+    height: 56.2vh;
+    width:100%;
+}
+.ReceQtyDetSubWrapper,
+.PublishDetSubWrapper {
+    padding-left: 2%;
+    margin: 2%;
+}
+.ReceQtyDetSubRow{
+	margin: 1vh 0px;
+}
+.PublishDetSubRow{
+	margin: 1.6vh 0px;
+}
+.ReceQtyDetLabel,
+.PublishDetLabel{
+	width:25%;
+	color: #434343;
+    font-size: 2.5vh;
+    display: inline-block;
+    
+}
+.ReceQtyDetValue,
+.PublishDetValue{
+	width:72%;
+	display: inline-block;
+    
+}
+
+ 			/* Masters Publisher CSS */
+ 			
+.pubtable_Itmcode
+{
+	width:10%;
+}
+.pubtable_Name{
+	width:20%;
+}
+.pubtable_City,
+.pubtable_State,
+.pubtable_Pin{
+	width:8%;
+}
+.pubtable_Phone,
+.pubtable_E-mail{
+	width:18%;
+}
+.pubtable_Action{
+	width:10%;
+	text-align:center;
+}
+.pubtable_Action a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+.pubtable_Action a {
+    color: #337ab7;
+    text-decoration: none;
+    font-size: 14px;
+}
+.radioValuecontrol{
+	width: 3%;
+    border: none;
+    height: 2.5vh;
+    transition: all 350ms ease;
+}
+.Rsmall_length{
+	width:50%;
+}
+#sales_productsearch .search_salesOrdQty  input {
+    width: 75%;
+}
+
+						/* Peurchaseapproved CSS */
+
+.purapproved_num
+{
+	width:15%;
+}
+.purapproved_date,
+.purapproved_value,
+.purapproved_status,
+.purapproved_view{
+	width:10%;
+}
+
+.purapproved_custname{
+	width:45%;
+}
+
+.purapproved_view a{
+	color: #337ab7;
+    text-decoration: none;
+    font-size: 14px;
+}
+.purapproved_view a:hover{
+	text-decoration: underline;
+	cursor:pointer
+}
+.apprproduct_code,
+.apprproduct_price,
+.apprproduct_avlqty,
+.apprproduct_ordqty,
+.apprproduct_value{
+	width:12%;
+}
+.apprproduct_SNo{
+	width:5%;
+}
+.apprproduct_desc{
+	width:35%;
+}
+
+.purchApprovedLeft{
+	width:50%;
+}
+.showhide{
+	width: 65%;
+    display: none;
+    margin-left: 3%;;
+
+}
+.radioname{
+	width:10%;
+	/* font-weight: bold; */
+    color: white;
+    font-size:14px;
+    vertical-align: super; 	
+}
+
+		/* Modify Publisher CSS */
+		
+.avgModifyForm_header{
+ 	padding: 5px;
+    background: #a1c643;
+    color:#fff;
+ }
+ .avgModifyFormWrapper{
+ 	background: #fff;
+    width: 98%;
+    margin: 1%;
+    border: 1px solid #ddd;
+ } 
+ 
+ .inventoryForm_label.align_right{
+ 	padding-right:3%;
+ }
+ .avgFormModify_row{
+ padding:1.27% 2%;
+ }
+ 
+ .avgFormModify_row:nth-child(even){
+ 	background: #efefef;
+ }
+ 
+ .avgForm_value input{
+ 	width: 95%;
+    border: 1px solid #ddd;
+    height: 4vh;
+    padding-left: 5px;
+    outline: none;
+ }
+ 
+ .avgForm_value select{
+ 	width: 96%;
+    border: 1px solid #ddd;
+    height: 4.5vh;
+    padding-left: 5px;
+    outline: none;
+ }
+ .avgForm_smallDiv{
+ 	width:33%;
+ 	float:left;
+ }
+ .avgForm_smallDiv .avgForm_label{
+ 	display: inline-block;
+    width: 32%;
+    padding-left: 5%;
+ }
+ 
+ .avgForm_smallDiv .avgForm_value{
+ 	display:inline-block;
+ 	width:56%;
+ }
+ 
+ .paymentrelDiv fieldset {
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  border: none;
+  box-shadow: 0px 0px 2px rgba(0,0,0,1);
+  background-color: rgb(240,240,240);
+}
+
+.paymentrelDiv legend{
+  background-color: #789847;
+  padding: 0.3rem;
+  font-size: 16px;
+  color: white;
+  text-shadow: 1px 1px 1px rgba(0,0,0,0.5);
+  transform: translateX(-1.1rem);
+  box-shadow: -1px 1px 1px rgba(0,0,0,0.8);
+}
+ 
+ .paymentrelDiv legend:after {
+  content: "";
+  height: 0;
+  width:0;
+  background-color: transparent;
+  border-top: 0.0rem solid transparent;
+  border-right:  0.35rem solid black;
+  border-bottom: 0.45rem solid transparent;
+  border-left: 0.0rem solid transparent;
+  position:absolute;
+  left:-0.075rem;
+  bottom: -0.45rem;
+}
+
+.avgLegend_smallDiv{
+ 	width:50%;
+ 	float:left;
+ 	margin-bottom: 0.5%;
+ }
+ .avgLegend_smallDiv .avgForm_label{
+ 	display: inline-block;
+    width: 40%;
+    padding-left: 5%;
+ }
+ 
+ .avgLegend_smallDiv .avgForm_value{
+ 	display:inline-block;
+ 	width:48%;
+ }
+ 
+ 
+ 			/* Masters Vendor CSS */
+ 			
+.ventable_Itmcode
+{
+	width:10%;
+}
+.ventable_Name{
+	width:20%;
+}
+.ventable_City,
+.ventable_State,
+.ventable_Pin{
+	width:8%;
+}
+.ventable_Phone,
+.ventable_E-mail{
+	width:18%;
+}
+.ventable_Action{
+	width:10%;
+	text-align:center;
+}
+.ventable_Action a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+.ventable_Action a {
+    color: #337ab7;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.aprovemsgDiv{
+	width: 30%;
+    float: right !important;
+    color: #fff;
+}
+.apprheader_div{
+	text-align: center;
+    font-weight: 600;
+}
+.apprheader_Subdiv{
+	text-align: center;
+	font-size: 15px;
+}
+.apprheader_div span{
+	font-weight:lighter;
+}
+
+
+#printSalesInvoiceDetails{
+	background: #a1c643;
+    border: none;
+    font-size: 18px;
+    padding: 2px 15px;
+    float: right;
+    	
+}
+
+#printPurchaseInvoiceDetails{
+	background: #a1c643;
+    border: none;
+    font-size: 18px;
+    padding: 2px 15px;
+}
+		
+	

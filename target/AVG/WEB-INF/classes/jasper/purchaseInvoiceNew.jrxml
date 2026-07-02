@@ -1,0 +1,386 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="donationReceipt" pageWidth="297" pageHeight="421" columnWidth="257" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="bbd560e1-cd4d-43e0-b9db-dc29491c0992">
+	<property name="ireport.zoom" value="2.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<parameter name="CONTEXT" class="java.lang.String"/>
+	<field name="companyName" class="java.lang.String"/>
+	<field name="comapnyAddressLine1" class="java.lang.String"/>
+	<field name="companyMobileNumber" class="java.lang.String"/>
+	<field name="companyPhoneNumber" class="java.lang.String"/>
+	<field name="companyEmail" class="java.lang.String"/>
+	<field name="invoiceNumber" class="java.lang.String"/>
+	<field name="purchaseDateStr" class="java.lang.String"/>
+	<field name="vendorName" class="java.lang.String"/>
+	<field name="transactionPaymentMode" class="java.lang.String"/>
+	<field name="itemDescription" class="java.lang.String"/>
+	<field name="purchaseQuantity" class="java.lang.Integer"/>
+	<field name="netAmount" class="java.lang.Double"/>
+	<field name="availableQuantity" class="java.lang.Integer"/>
+	<field name="purchaseAmount" class="java.lang.Double"/>
+	<field name="productCostPrice" class="java.lang.Double"/>
+	<field name="rupees" class="java.lang.String"/>
+	<field name="sno" class="java.lang.Integer"/>
+	<field name="trustName" class="java.lang.String"/>
+	<field name="deptName" class="java.lang.String"/>
+	<field name="transactionReferenceNumber" class="java.lang.String"/>
+	<field name="vendorAddress" class="java.lang.String"/>
+	<field name="vendorCity" class="java.lang.String"/>
+	<field name="vendorState" class="java.lang.String"/>
+	<field name="vendorCountry" class="java.lang.String"/>
+	<field name="vendorZipCode" class="java.lang.String"/>
+	<field name="vendorPhone" class="java.lang.String"/>
+	<field name="vendorEMail" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="90" splitType="Stretch">
+			<textField isBlankWhenNull="true">
+				<reportElement x="50" y="0" width="207" height="12" uuid="ac965a6e-4615-44f8-85f4-463cda4dc9ab"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="8" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{companyName}+" ("+$F{trustName}+")"]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="51" y="22" width="206" height="12" uuid="0a331091-2d0f-42e9-b48b-de7e3887e543"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="8" isBold="false"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{comapnyAddressLine1}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="1" y="33" width="22" height="8" uuid="92b654c6-d6e4-4719-bc11-89764d778814"/>
+				<textElement>
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Contact:]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="23" y="33" width="234" height="8" uuid="43e14a05-0035-49f8-8a6d-8914670e41f8"/>
+				<textElement>
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{companyMobileNumber}+"/"+$F{companyPhoneNumber}+" * "+$F{companyEmail}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="0" y="41" width="257" height="1" uuid="bb513dd1-1e28-43dd-89ca-5981f74aaa22"/>
+			</line>
+			<line>
+				<reportElement x="0" y="59" width="257" height="1" uuid="26d41529-c8a4-45d6-adc1-17c48ea59f9b"/>
+			</line>
+			<staticText>
+				<reportElement x="0" y="42" width="257" height="12" uuid="1f4cc3ac-6bc8-4fcd-b81f-c9228323bc84"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="8" isBold="true"/>
+				</textElement>
+				<text><![CDATA[**************** PURCHASE INVOICE RECEIPT  *****************]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="32" y="60" width="115" height="8" uuid="14b30021-e97e-4969-a83f-52b12079f074"/>
+				<textElement>
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{invoiceNumber}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="60" width="31" height="8" uuid="2702a5b5-dfb5-447f-b669-1a3bd3cc31f8"/>
+				<textElement>
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Invoice No]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="176" y="60" width="28" height="8" uuid="2e87521a-2195-409e-9d2d-a5e554260ac7"/>
+				<textElement textAlignment="Right">
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Date :]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="204" y="60" width="52" height="8" uuid="5ef4d38b-6b67-4157-8088-c3aa3321e387"/>
+				<textElement>
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{purchaseDateStr}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="32" y="67" width="115" height="8" uuid="2a605b35-6ffe-4eaf-bafe-43652230ad2f"/>
+				<textElement>
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{vendorName}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="67" width="30" height="8" uuid="d4d2551f-35a8-4269-ac40-da154916dea7"/>
+				<textElement>
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Customer]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="60" width="3" height="8" uuid="68501230-dc4d-4d6b-a181-036d6be817a7"/>
+				<textElement>
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[:]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="30" y="67" width="3" height="8" uuid="7999f0e3-446f-433c-bfe9-3bb471d8c1bd"/>
+				<textElement>
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[:]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="50" y="11" width="207" height="12" uuid="92af68f7-1204-45c8-af11-d46a06d54ee9"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="8" isBold="true"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{deptName}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="74" width="176" height="8" uuid="4cb214b6-c334-4c31-9b7c-686c8a1dc965"/>
+				<textElement>
+					<font size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{vendorAddress}+""+$F{vendorCity}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="81" width="176" height="8" uuid="48e1a9e1-54ba-44b9-a74d-e3091823b433"/>
+				<textElement>
+					<font size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{vendorState}+""+$F{vendorZipCode}+""+$F{vendorCountry}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="176" y="67" width="28" height="8" uuid="ca673d54-2881-45a7-81e1-f1bdff178340"/>
+				<textElement textAlignment="Right">
+					<font size="5"/>
+				</textElement>
+				<text><![CDATA[Ph :]]></text>
+			</staticText>
+			<textField>
+				<reportElement x="204" y="67" width="53" height="8" uuid="417f3385-06d0-41da-967d-7471d7d6a280"/>
+				<textElement>
+					<font size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{vendorPhone}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="2" y="51" width="256" height="8" uuid="edaec483-19f6-43be-a17a-304cd6ceaf86"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="SansSerif" size="5" isBold="false"/>
+				</textElement>
+				<text><![CDATA[Donation towards publication and distribution of books]]></text>
+			</staticText>
+			<image>
+				<reportElement x="4" y="0" width="29" height="33" uuid="9c25f825-1312-4d8b-95d9-c29c9e6648c2"/>
+				<imageExpression><![CDATA[$P{CONTEXT}.toString()+"assets/images/AVGLogo.png"]]></imageExpression>
+			</image>
+		</band>
+	</title>
+	<columnHeader>
+		<band height="8" splitType="Stretch">
+			<line>
+				<reportElement x="0" y="-1" width="257" height="1" isRemoveLineWhenBlank="true" isPrintWhenDetailOverflows="true" uuid="7eb00f2f-23e0-4d86-bd06-38354c721a35"/>
+			</line>
+			<line>
+				<reportElement x="0" y="7" width="257" height="1" isRemoveLineWhenBlank="true" isPrintWhenDetailOverflows="true" uuid="d7c0f477-0ee9-4e80-8541-cda60230f340"/>
+			</line>
+			<staticText>
+				<reportElement x="0" y="0" width="25" height="8" isRemoveLineWhenBlank="true" isPrintWhenDetailOverflows="true" uuid="77772875-015b-4b42-b17c-1934e8beaae8"/>
+				<textElement>
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[S.No.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="25" y="0" width="122" height="8" isRemoveLineWhenBlank="true" isPrintWhenDetailOverflows="true" uuid="4b75c10a-0280-4b14-95f0-ad4f822899e7"/>
+				<textElement>
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Particulars]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="147" y="0" width="19" height="8" isRemoveLineWhenBlank="true" isPrintWhenDetailOverflows="true" uuid="ff405f18-2c9a-4cdc-89b8-5c02c34696f4"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[C.Price]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="166" y="0" width="24" height="8" isRemoveLineWhenBlank="true" isPrintWhenDetailOverflows="true" uuid="a5e70a2c-9dd1-4941-b919-2f02aecaa034"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Avl.Qty]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="226" y="0" width="31" height="8" isRemoveLineWhenBlank="true" isPrintWhenDetailOverflows="true" uuid="190e765f-deb3-48ff-8bfa-4ddefaaff375"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Amount]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="190" y="0" width="36" height="8" isRemoveLineWhenBlank="true" isPrintWhenDetailOverflows="true" uuid="be2d686a-0fa9-47b5-8a48-0b49d1190f8f"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Ord.Qty]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="8" splitType="Stretch">
+			<textField isStretchWithOverflow="true" isBlankWhenNull="true">
+				<reportElement positionType="Float" stretchType="RelativeToTallestObject" isPrintRepeatedValues="false" x="25" y="0" width="122" height="8" isRemoveLineWhenBlank="true" isPrintWhenDetailOverflows="true" uuid="7f974014-1ed5-4def-a296-f2ba4e024218"/>
+				<textElement>
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{itemDescription}]]></textFieldExpression>
+			</textField>
+			<textField pattern="###0.00" isBlankWhenNull="true">
+				<reportElement x="166" y="0" width="24" height="8" uuid="0de8b9d8-ce50-44d7-bbe1-7c2744f94aab"/>
+				<textElement textAlignment="Right">
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{availableQuantity}]]></textFieldExpression>
+			</textField>
+			<textField pattern="###0.00" isBlankWhenNull="true">
+				<reportElement x="226" y="0" width="31" height="8" uuid="66433619-f9fe-4667-af64-23e0ad62330d"/>
+				<textElement textAlignment="Right">
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{purchaseAmount}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="147" y="0" width="19" height="8" uuid="d16002ec-6f3d-4d0b-b5b0-4eb12447a2e8"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{productCostPrice}]]></textFieldExpression>
+			</textField>
+			<textField pattern="###0.00" isBlankWhenNull="true">
+				<reportElement x="190" y="0" width="36" height="8" uuid="8167797f-0810-4644-884e-72e6670d58ba"/>
+				<textElement textAlignment="Right">
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{purchaseQuantity}]]></textFieldExpression>
+			</textField>
+			<textField isBlankWhenNull="true">
+				<reportElement x="1" y="0" width="24" height="8" uuid="706fdcf3-4d9f-4ea3-ab63-5824d0af34a5"/>
+				<textElement>
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$V{REPORT_COUNT}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<pageFooter>
+		<band splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="51" splitType="Immediate">
+			<staticText>
+				<reportElement x="190" y="43" width="68" height="8" uuid="a23261c2-b494-4579-aef9-0c49c25ac645"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<text><![CDATA[For Books & Audio Dept.]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="190" y="35" width="65" height="8" uuid="8d67a6e4-abfa-4a76-9456-afefa896615c"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<text><![CDATA[Manager]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="190" y="17" width="67" height="8" uuid="12bf6e80-5b04-4789-9120-ac5017d75bd8"/>
+				<textElement textAlignment="Center">
+					<font fontName="SansSerif" size="5" isBold="false"/>
+				</textElement>
+				<text><![CDATA[For Sruti Seva Trust]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="25" y="17" width="150" height="18" uuid="dd3f976e-ca04-4d38-8bc7-23943a0d6abe"/>
+				<textElement>
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{rupees}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="3" y="17" width="22" height="8" uuid="6b7d8455-225c-4599-aced-d6dc32d35820"/>
+				<textElement>
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Rupees :]]></text>
+			</staticText>
+			<textField pattern="###0.00" isBlankWhenNull="true">
+				<reportElement x="226" y="1" width="31" height="8" uuid="c34339d8-2df1-4574-8bd1-54e3c6f87254"/>
+				<textElement textAlignment="Right">
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{netAmount}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="0" y="15" width="257" height="1" uuid="b5c5601b-5195-45cc-98b5-be5ec91293f6"/>
+			</line>
+			<staticText>
+				<reportElement x="166" y="1" width="60" height="8" uuid="a651985e-7d29-408e-83bc-1006ec3e9fe9"/>
+				<textElement textAlignment="Right">
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Net Amount :]]></text>
+			</staticText>
+			<line>
+				<reportElement x="0" y="-1" width="257" height="1" uuid="08caab7c-2d47-4d9d-b978-eb99ad9547c5"/>
+			</line>
+			<textField isBlankWhenNull="true">
+				<reportElement x="23" y="0" width="129" height="8" uuid="f4ba6d3b-c500-4786-b175-cbc06509a853"/>
+				<textElement>
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{transactionPaymentMode}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="0" y="0" width="22" height="8" uuid="eb346d38-13db-4f9a-aa79-d107c9b244d9"/>
+				<textElement>
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Payment ]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="7" width="22" height="8" uuid="63fb6f19-9bd3-4dd7-825a-d7fa96ad94ec"/>
+				<textElement>
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Ref. No]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="21" y="7" width="3" height="8" uuid="9a9063d9-efe8-49cf-b829-9a2f58639f7a"/>
+				<textElement>
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[:]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="23" y="7" width="129" height="8" uuid="037a1a85-f874-469f-b4e1-b1a9b50fc040"/>
+				<textElement>
+					<font fontName="SansSerif" size="5"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{transactionReferenceNumber}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="21" y="0" width="3" height="8" uuid="1b44d683-0282-4b06-97f5-576abe930982"/>
+				<textElement>
+					<font fontName="SansSerif" size="5" isBold="true"/>
+				</textElement>
+				<text><![CDATA[:]]></text>
+			</staticText>
+		</band>
+	</summary>
+</jasperReport>

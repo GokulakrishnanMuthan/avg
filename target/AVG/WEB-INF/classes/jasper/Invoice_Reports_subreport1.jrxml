@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="Invoice_Reports_subreport1" pageWidth="250" pageHeight="802" columnWidth="250" leftMargin="0" rightMargin="0" topMargin="0" bottomMargin="0" uuid="70d2f390-5075-45ed-90c3-1582b5b46c37">
+	<property name="ireport.zoom" value="1.0"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<field name="amountDescSummary" class="java.lang.String"/>
+	<field name="totalamountSummary" class="java.lang.Double"/>
+	<field name="disp_seq" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<detail>
+		<band height="22" splitType="Stretch">
+			<textField pattern="#,##0.00" isBlankWhenNull="true">
+				<reportElement x="125" y="0" width="80" height="20" isRemoveLineWhenBlank="true" uuid="98dc2f2b-5a54-4e33-a942-d2c9bb4c412b">
+					<printWhenExpression><![CDATA[!$F{disp_seq}.equals( "4" ) && !$F{disp_seq}.equals( "5" )]]></printWhenExpression>
+				</reportElement>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA[$F{totalamountSummary}]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="115" y="0" width="10" height="20" isRemoveLineWhenBlank="true" uuid="b0990d78-e0c2-407c-ae14-1c2f53592efd">
+					<printWhenExpression><![CDATA[!$F{disp_seq}.equals( "4" ) && !$F{disp_seq}.equals( "5" )]]></printWhenExpression>
+				</reportElement>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[:]]></text>
+			</staticText>
+			<textField isBlankWhenNull="true">
+				<reportElement x="0" y="0" width="115" height="20" isRemoveLineWhenBlank="true" uuid="d594f816-778b-43d9-b6f0-affd4229cf60">
+					<printWhenExpression><![CDATA[!$F{disp_seq}.equals( "4" ) && !$F{disp_seq}.equals( "5" )]]></printWhenExpression>
+				</reportElement>
+				<textFieldExpression><![CDATA[$F{amountDescSummary}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+</jasperReport>
